@@ -1,5 +1,14 @@
 {
   "schema": 1,
   "updated": "2026-12-01",
-  "releases": []
+  "releases": [
+    {
+      "version": "0.3.1",
+      "version_code": 16,
+      "url": "https://github.com/frazier-zh/bliss_app/releases/tag/v0.3.1",
+      "released": "2026-12-01",
+      "min_android": 29,
+      "notes": "One look across the app, a page per sensor chart, app update check"
+    }
+  ]
 }

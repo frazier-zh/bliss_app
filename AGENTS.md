@@ -25,7 +25,9 @@ release checklist are in `README.md`.
 5. **The APK is signed with the release key** the installed apps carry.
    `apksigner verify --print-certs bliss-X.Y.Z.apk` (same `build-tools`) must
    show the same certificate digest as the previous release. A debug-signed
-   APK is never published.
+   APK is never published. The release certificate (since v0.3.1) has
+   SHA-256 digest
+   `482dcc7c65b4198ccf3fad2bea9d767c7568d62e23cf3f2eaea607f6945e1d4b`.
 6. **`url` is the release page** (`https://github.com/frazier-zh/bliss_app/releases/tag/vX.Y.Z`),
    `https` only. Keep the JSON valid and the format in `README.md`; the app
    ignores the whole file if `schema` is not 1.
